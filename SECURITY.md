@@ -19,6 +19,8 @@ Rapporten kan skrives på norsk eller engelsk.
   sjekker er grønne (`dependabot-automerge.yml`). Andre oppdateringer merges for hånd.
 - Arbeidsflyter har bare lesetilgang som standard, og jobber ber om mer bare når de trenger det.
   `persist-credentials: false` på hver checkout.
+- Ingen arbeidsflyt bruker `pull_request_target`, som GitHub blokkerer i offentlige repoer. Automatisk merge av
+  Dependabot kjører på `pull_request`.
 - Hemmeligheter ligger i GitHub-miljøer som bare tillater `main`, aldri i koden. `.gitignore` blokkerer `.env` og
   nøkkelfiler.
 - Secret scanning med push protection, Dependabot-varsler og sikkerhetsoppdateringer er slått på (organisasjonens
